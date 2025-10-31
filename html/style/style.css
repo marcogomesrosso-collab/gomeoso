@@ -1,0 +1,106 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: radial-gradient(circle at top, #0d0d0d, #000);
+  color: #fff;
+  overflow-x: hidden;
+  transition: background 1s ease;
+}
+
+/* Header e navigazione */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: rgba(20, 20, 20, 0.9);
+  position: fixed;
+  top: 0;
+  width: 100%;
+  backdrop-filter: blur(8px);
+  z-index: 1000;
+}
+
+h1 {
+  color: #00aaff;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+nav a {
+  color: #bbb;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav a.active, nav a:hover {
+  color: #00aaff;
+}
+
+/* Contenuto principale */
+main {
+  padding-top: 120px;
+  text-align: center;
+}
+
+.page {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.7s ease;
+  position: absolute;
+  width: 100%;
+  left: 0;
+  top: 120px;
+  visibility: hidden;
+}
+
+.page.active {
+  opacity: 1;
+  transform: translateY(0);
+  visibility: visible;
+  position: relative;
+}
+
+/* Sezioni */
+h2 {
+  color: #00ccff;
+  margin-bottom: 15px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin: 10px 0;
+  font-size: 1.1em;
+}
+
+.socials a {
+  display: inline-block;
+  margin: 10px;
+  color: #fff;
+  padding: 10px 20px;
+  border: 2px solid #00aaff;
+  border-radius: 25px;
+  transition: 0.3s;
+}
+
+.socials a:hover {
+  background: #00aaff;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(10, 10, 10, 0.8);
+  font-size: 0.9em;
+  color: #777;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
